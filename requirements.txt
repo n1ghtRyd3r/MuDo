@@ -1,0 +1,4 @@
+# Deno for JS curl -fsSL https://deno.land/install.sh | sh
+
+python-telegram-bot~=22.7
+dotenv~=0.9.9
