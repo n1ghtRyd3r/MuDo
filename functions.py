@@ -24,7 +24,7 @@ async def hola(update:Update, context:ContextTypes):
     str_message = update.message.text # Almacenamos el mensaje enviado por el usuario 
 
     if root_func:
-        list_responses = ["GUAU GUAU","GILIPOLLAS"] # Lista con posibles respuestas
+        list_responses = ["GUAU GUAU","FUNCIONA"] # Lista con posibles respuestas
         int_logs = int # Variable que almacena la respuesta del bot para mostrarla en los logs
 
         if "Perro" in str_message: # Si el comando start va acompañado de Perro
